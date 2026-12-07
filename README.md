@@ -9,17 +9,7 @@ Programming Language: C#
 
 Development Environment: Microsoft Visual Studio
 
-Framework: Windows Forms (.NET)
 
-Submitted By: ______________________
-
-Roll Number: ______________________
-
-Course / Department: ______________________
-
-Submitted To: ______________________
-
-Submission Date: ______________________
 
 1. INTRODUCTION
 
